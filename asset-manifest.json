@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/portv2/static/css/main.f1b52cc9.css",
+    "main.js": "/portv2/static/js/main.efbedf13.js",
+    "static/media/alen.jpg": "/portv2/static/media/alen.76332cba9a73681ac440.jpg",
+    "static/media/next.png": "/portv2/static/media/next.8f854bd95b6b63d16f9a.png",
+    "static/media/alen-full.jpg": "/portv2/static/media/alen-full.39c07d69df3253cccb96.jpg",
+    "static/media/www.png": "/portv2/static/media/www.4b72d14b72f7b2c61d19.png",
+    "static/media/linkedin.png": "/portv2/static/media/linkedin.91a44cef00a56bd8dc73.png",
+    "index.html": "/portv2/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.f1b52cc9.css",
+    "static/js/main.efbedf13.js"
+  ]
+}
