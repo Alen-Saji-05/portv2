@@ -1,0 +1,116 @@
+{
+  "featured_projects": [
+    {
+      "name": "Hirelens",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "Real-time interview assistant. A Chrome extension captures Google Meet audio, Deepgram transcribes it in under a second, and Llama 3 on Groq flags answers that contradict resume claims. Second place at HackSUS V.",
+      "languages": [
+        {
+          "name": "FastAPI",
+          "color": "#05998b"
+        },
+        {
+          "name": "React",
+          "color": "#61dafb"
+        },
+        {
+          "name": "Llama 3",
+          "color": "#7c5cff"
+        }
+      ],
+      "type": "fullstack"
+    },
+    {
+      "name": "Hallucination Detection",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "Real-time system that fine-tunes a base language model to improve factual consistency on standard benchmarks, with fixes to context generation across test domains.",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3776ab"
+        },
+        {
+          "name": "Fine-tuning",
+          "color": "#0be779"
+        }
+      ],
+      "type": "web"
+    },
+    {
+      "name": "AD Client IP Analyzer",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "Finds the real client IP behind Active Directory sessions using RDP session parsing and network connection analysis over pywinrm.",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3776ab"
+        },
+        {
+          "name": "pywinrm",
+          "color": "#f5a623"
+        }
+      ],
+      "type": "web"
+    },
+    {
+      "name": "AD Security Analyzer",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "Audits AD accounts for risky logins and privilege misuse, classifying account risk from group memberships and security flags.",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3776ab"
+        },
+        {
+          "name": "BloodHound",
+          "color": "#d9402f"
+        },
+        {
+          "name": "ldap3",
+          "color": "#4f7bff"
+        }
+      ],
+      "type": "web"
+    },
+    {
+      "name": "Stybay Product Scraper",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "High-performance scraper for Myntra, Ajio and Flipkart listings with anti-blocking, error handling and a Flask API in front.",
+      "languages": [
+        {
+          "name": "Selenium",
+          "color": "#43b02a"
+        },
+        {
+          "name": "Flask",
+          "color": "#cccccc"
+        },
+        {
+          "name": "BeautifulSoup",
+          "color": "#f5a623"
+        }
+      ],
+      "type": "web"
+    },
+    {
+      "name": "Employee Management System",
+      "link": "https://github.com/Alen-Saji-05",
+      "description": "Built for Radex, a defence-sector startup: employee records, roles and organizational data behind a secure schema and role-based permissions.",
+      "languages": [
+        {
+          "name": "Backend",
+          "color": "#4f7bff"
+        },
+        {
+          "name": "RBAC",
+          "color": "#0be779"
+        },
+        {
+          "name": "SQL",
+          "color": "#f5a623"
+        }
+      ],
+      "type": "fullstack"
+    }
+  ]
+}

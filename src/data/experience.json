@@ -1,0 +1,86 @@
+{
+  "experience": [
+    {
+      "id": 3,
+      "link": "https://linkedin.com/in/alen-saji-skariah",
+      "company": "Digital University Kerala",
+      "title": "Cybersecurity Intern",
+      "dateFrom": "May 2025",
+      "dateTo": "Jun 2025",
+      "info": [
+        "Built a Python Active Directory security analyzer that detects risky logins and privilege misuse.",
+        "Mapped login locations from Windows Event Logs, RDP sessions and netstat, and classified account risk."
+      ],
+      "stack": [
+        "Python",
+        "BloodHound",
+        "PingCastle",
+        "ldap3",
+        "pywinrm"
+      ],
+      "logowidth": 60,
+      "colourPrimary": "linear-gradient(to bottom, #1f3a8a, #4f7bff)"
+    },
+    {
+      "id": 2,
+      "link": "https://linkedin.com/in/alen-saji-skariah",
+      "company": "Stybay",
+      "title": "Software Developer",
+      "dateFrom": "Jun 2025",
+      "dateTo": "May 2026",
+      "info": [
+        "Built a Selenium and BeautifulSoup scraper for Myntra, Ajio and Flipkart listings, with anti-blocking and automated tests.",
+        "Shipped Flask REST APIs that connect search interfaces to backend services and cut query time."
+      ],
+      "stack": [
+        "Python",
+        "Flask",
+        "Selenium",
+        "BeautifulSoup",
+        "REST APIs"
+      ],
+      "logowidth": 60,
+      "colourPrimary": "linear-gradient(to bottom, #8a3a1f, #ff9a4f)"
+    },
+    {
+      "id": 1,
+      "link": "https://linkedin.com/in/alen-saji-skariah",
+      "company": "Innovature Labs",
+      "title": "Software Intern",
+      "dateFrom": "Jan 2026",
+      "dateTo": "Jul 2026",
+      "info": [
+        "Built full-stack features in Python and React on live production projects.",
+        "Designed REST APIs, authentication and database pipelines, and fixed production bugs."
+      ],
+      "stack": [
+        "Python",
+        "React",
+        "REST APIs",
+        "SQL"
+      ],
+      "logowidth": 60,
+      "colourPrimary": "linear-gradient(to bottom, #0b6b4f, #0be779)"
+    },
+    {
+      "id": 0,
+      "link": "https://linkedin.com/in/alen-saji-skariah",
+      "company": "Peoples Urban Development Group",
+      "title": "Software Developer Intern",
+      "dateFrom": "Jun 2026",
+      "dateTo": "Sep 2026",
+      "info": [
+        "Built a financial management system for bank employees covering payroll, transactions and reporting.",
+        "Designed schemas and added role-based access control to protect sensitive financial records."
+      ],
+      "stack": [
+        "Python",
+        "SQL",
+        "RBAC",
+        "Backend"
+      ],
+      "logowidth": 60,
+      "colourPrimary": "linear-gradient(to bottom, #5b2a86, #b07cff)"
+    }
+  ]
+}

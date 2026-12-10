@@ -1,0 +1,64 @@
+{
+  "skills": [
+    {
+      "skillName": "Python"
+    },
+    {
+      "skillName": "C"
+    },
+    {
+      "skillName": "MySQL"
+    },
+    {
+      "skillName": "React"
+    },
+    {
+      "skillName": "Flask"
+    },
+    {
+      "skillName": "FastAPI"
+    },
+    {
+      "skillName": "Selenium"
+    },
+    {
+      "skillName": "BeautifulSoup"
+    },
+    {
+      "skillName": "HTML5"
+    },
+    {
+      "skillName": "CSS3"
+    },
+    {
+      "skillName": "REST APIs"
+    },
+    {
+      "skillName": "Git"
+    },
+    {
+      "skillName": "GitHub"
+    },
+    {
+      "skillName": "VS Code"
+    },
+    {
+      "skillName": "BloodHound"
+    },
+    {
+      "skillName": "PingCastle"
+    },
+    {
+      "skillName": "Active Directory"
+    },
+    {
+      "skillName": "Cryptography"
+    },
+    {
+      "skillName": "Deepgram"
+    },
+    {
+      "skillName": "Llama 3"
+    }
+  ]
+}
